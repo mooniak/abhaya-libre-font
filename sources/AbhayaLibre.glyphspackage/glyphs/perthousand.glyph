@@ -6,28 +6,28 @@ components = (
 {
 alignment = -1;
 name = zero.numr;
-transform = "{1, 0, 0, 1, 759, 0}";
+transform = "{1, 0, 0, 1, 895, 0}";
 },
 {
 name = percent;
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 1163;
+width = 1371;
 },
 {
 components = (
 {
 alignment = -1;
 name = zero.numr;
-transform = "{1, 0, 0, 1, 804, 0}";
+transform = "{1, 0, 0, 1, 948, 0}";
 },
 {
 name = percent;
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 1231;
+width = 1452;
 }
 );
 leftMetricsKey = percent;

@@ -12,14 +12,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"648 432 LINE",
-"648 461 LINE",
-"70 461 LINE",
-"70 432 LINE"
+"764 509 LINE",
+"764 544 LINE",
+"83 544 LINE",
+"83 509 LINE"
 );
 }
 );
-width = 718;
+width = 847;
 },
 {
 components = (
@@ -32,14 +32,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"667 432 LINE",
-"667 462 LINE",
-"67 462 LINE",
-"67 432 LINE"
+"787 509 LINE",
+"787 545 LINE",
+"79 545 LINE",
+"79 509 LINE"
 );
 }
 );
-width = 734;
+width = 866;
 }
 );
 unicode = 0126;

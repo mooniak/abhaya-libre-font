@@ -13,8 +13,8 @@ sinhala:
       # ං + ශ stays in ss03, where Abhaya has always had it.
       - {group: AnusvaraSha, to: ss03}
 
-  # Touching clusters: pull the second consonant 113 units towards the first.
-  dist: -113
+  # Touching clusters: pull the second consonant 133 units towards the first (113 before the ×1.1792 rescale).
+  dist: -133
 
   # ZWJ conjunct spellings become the encoded prenasalised letters, as they always have
   # here: ම්‍බ -> ඹ, ඞ්‍ග -> ඟ, ණ්‍ඩ -> ඬ, ඤ්‍ජ -> ඦ.

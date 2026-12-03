@@ -7,23 +7,23 @@ paths = (
 {
 closed = 1;
 nodes = (
-"424 216 LINE",
-"424 252 LINE",
-"45 252 LINE",
-"45 216 LINE"
+"500 255 LINE",
+"500 297 LINE",
+"53 297 LINE",
+"53 255 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"212 38 LINE",
-"257 38 LINE",
-"257 430 LINE",
-"212 430 LINE"
+"250 45 LINE",
+"303 45 LINE",
+"303 507 LINE",
+"250 507 LINE"
 );
 }
 );
-width = 469;
+width = 553;
 },
 {
 background = {
@@ -31,19 +31,19 @@ paths = (
 {
 closed = 1;
 nodes = (
-"404 233 LINE",
-"404 275 LINE",
-"15 275 LINE",
-"15 233 LINE"
+"476 275 LINE",
+"476 324 LINE",
+"18 324 LINE",
+"18 275 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"182 68 LINE",
-"237 68 LINE",
-"237 440 LINE",
-"182 440 LINE"
+"215 80 LINE",
+"279 80 LINE",
+"279 519 LINE",
+"215 519 LINE"
 );
 }
 );
@@ -53,23 +53,23 @@ paths = (
 {
 closed = 1;
 nodes = (
-"418 213 LINE",
-"418 255 LINE",
-"30 255 LINE",
-"30 213 LINE"
+"493 251 LINE",
+"493 301 LINE",
+"35 301 LINE",
+"35 251 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"197 33 LINE",
-"252 33 LINE",
-"252 435 LINE",
-"197 435 LINE"
+"232 39 LINE",
+"297 39 LINE",
+"297 513 LINE",
+"232 513 LINE"
 );
 }
 );
-width = 448;
+width = 528;
 }
 );
 unicode = 002B;

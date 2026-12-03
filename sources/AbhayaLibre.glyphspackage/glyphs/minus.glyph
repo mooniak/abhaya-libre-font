@@ -7,14 +7,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"424 216 LINE",
-"424 252 LINE",
-"45 252 LINE",
-"45 216 LINE"
+"500 255 LINE",
+"500 297 LINE",
+"53 297 LINE",
+"53 255 LINE"
 );
 }
 );
-width = 469;
+width = 553;
 },
 {
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
@@ -22,14 +22,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"418 213 LINE",
-"418 255 LINE",
-"30 255 LINE",
-"30 213 LINE"
+"493 251 LINE",
+"493 301 LINE",
+"35 301 LINE",
+"35 251 LINE"
 );
 }
 );
-width = 448;
+width = 528;
 }
 );
 unicode = 2212;

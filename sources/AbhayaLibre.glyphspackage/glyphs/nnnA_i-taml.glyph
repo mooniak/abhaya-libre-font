@@ -5,27 +5,27 @@ layers = (
 components = (
 {
 name = "nnna-taml";
-transform = "{1, 0, 0, 1, 220, 0}";
+transform = "{1, 0, 0, 1, 259, 0}";
 },
 {
 name = "aisign-taml.la";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 1200;
+width = 1415;
 },
 {
 components = (
 {
 name = "nnna-taml";
-transform = "{1, 0, 0, 1, 250, 0}";
+transform = "{1, 0, 0, 1, 295, 0}";
 },
 {
 name = "aisign-taml.la";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 1315;
+width = 1551;
 }
 );
 leftMetricsKey = "ai-sign-taml.alt";

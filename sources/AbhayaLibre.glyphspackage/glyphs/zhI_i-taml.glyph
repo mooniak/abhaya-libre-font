@@ -8,11 +8,11 @@ name = "zha-taml";
 },
 {
 name = "iisign-taml.alt";
-transform = "{1, 0, 0, 1, 634, 0}";
+transform = "{1, 0, 0, 1, 748, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 682;
+width = 804;
 },
 {
 components = (
@@ -21,11 +21,11 @@ name = "zha-taml";
 },
 {
 name = "iisign-taml.alt";
-transform = "{1, 0, 0, 1, 655, 0}";
+transform = "{1, 0, 0, 1, 772, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 732;
+width = 863;
 },
 {
 associatedMasterId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
@@ -37,12 +37,12 @@ transform = "{1, 0, 0, 1, -1, 0}";
 {
 alignment = -1;
 name = "iisign-taml.alt";
-transform = "{1, 0, 0, 1, 635, 1}";
+transform = "{1, 0, 0, 1, 749, 1}";
 }
 );
 layerId = "D9A833AC-3AA0-4BFF-A795-3B405296B687";
 name = "Sep 7 21, 15:01";
-width = 671;
+width = 791;
 },
 {
 associatedMasterId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
@@ -53,12 +53,12 @@ name = "zha-taml";
 {
 alignment = -1;
 name = "iisign-taml.alt";
-transform = "{1, 0, 0, 1, 634, 1}";
+transform = "{1, 0, 0, 1, 748, 1}";
 }
 );
 layerId = "A7F8B26A-2F6B-4062-981B-687F7A0323FC";
 name = "Sep 7 21, 15:17";
-width = 682;
+width = 804;
 }
 );
 }

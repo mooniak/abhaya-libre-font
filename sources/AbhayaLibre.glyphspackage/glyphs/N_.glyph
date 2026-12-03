@@ -5,11 +5,11 @@ layers = (
 anchors = (
 {
 name = bottom;
-position = "{337, 0}";
+position = "{397, 0}";
 },
 {
 name = top;
-position = "{337, 630}";
+position = "{397, 743}";
 }
 );
 background = {
@@ -17,42 +17,42 @@ paths = (
 {
 closed = 1;
 nodes = (
-"225 0 LINE",
-"225 20 OFFCURVE",
-"219 26 OFFCURVE",
-"199 26 CURVE SMOOTH",
-"140 26 LINE",
-"140 600 LINE",
-"20 600 LINE",
-"20 574 LINE",
-"100 574 LINE",
-"100 26 LINE",
-"20 26 LINE",
-"20 0 LINE"
+"265 0 LINE",
+"265 24 OFFCURVE",
+"258 31 OFFCURVE",
+"235 31 CURVE SMOOTH",
+"165 31 LINE",
+"165 708 LINE",
+"24 708 LINE",
+"24 677 LINE",
+"118 677 LINE",
+"118 31 LINE",
+"24 31 LINE",
+"24 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"579 574 LINE",
-"659 574 LINE",
-"659 600 LINE",
-"454 600 LINE",
-"454 574 LINE",
-"539 574 LINE",
-"539 5 LINE",
-"579 5 LINE"
+"683 677 LINE",
+"777 677 LINE",
+"777 708 LINE",
+"535 708 LINE",
+"535 677 LINE",
+"636 677 LINE",
+"636 6 LINE",
+"683 6 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"579 5 LINE",
-"540 124 LINE",
-"159 600 LINE",
-"110 600 LINE",
-"115 520 LINE",
-"533 -5 LINE"
+"683 6 LINE",
+"637 146 LINE",
+"188 708 LINE",
+"130 708 LINE",
+"136 613 LINE",
+"629 -6 LINE"
 );
 }
 );
@@ -62,44 +62,44 @@ paths = (
 {
 closed = 1;
 nodes = (
-"454 574 LINE",
-"539 574 LINE",
-"539 105 LINE",
-"555 105 LINE",
-"159 600 LINE",
-"20 600 LINE",
-"20 574 LINE",
-"100 574 LINE",
-"100 26 LINE",
-"20 26 LINE",
-"20 0 LINE",
-"225 0 LINE",
-"225 20 OFFCURVE",
-"219 26 OFFCURVE",
-"199 26 CURVE SMOOTH",
-"140 26 LINE",
-"140 514 LINE",
-"120 514 LINE",
-"533 -5 LINE",
-"579 5 LINE",
-"579 574 LINE",
-"659 574 LINE",
-"659 600 LINE",
-"454 600 LINE"
+"535 677 LINE",
+"636 677 LINE",
+"636 124 LINE",
+"654 124 LINE",
+"188 708 LINE",
+"24 708 LINE",
+"24 677 LINE",
+"118 677 LINE",
+"118 31 LINE",
+"24 31 LINE",
+"24 0 LINE",
+"265 0 LINE",
+"265 24 OFFCURVE",
+"258 31 OFFCURVE",
+"235 31 CURVE SMOOTH",
+"165 31 LINE",
+"165 606 LINE",
+"142 606 LINE",
+"629 -6 LINE",
+"683 6 LINE",
+"683 677 LINE",
+"777 677 LINE",
+"777 708 LINE",
+"535 708 LINE"
 );
 }
 );
-width = 669;
+width = 789;
 },
 {
 anchors = (
 {
 name = bottom;
-position = "{332, 0}";
+position = "{392, 0}";
 },
 {
 name = top;
-position = "{335, 630}";
+position = "{395, 743}";
 }
 );
 background = {
@@ -107,42 +107,42 @@ paths = (
 {
 closed = 1;
 nodes = (
-"222 0 LINE",
-"222 20 OFFCURVE",
-"215 27 OFFCURVE",
-"195 27 CURVE SMOOTH",
-"137 27 LINE",
-"137 600 LINE",
-"15 600 LINE",
-"15 573 LINE",
-"95 573 LINE",
-"95 27 LINE",
-"15 27 LINE",
-"15 0 LINE"
+"262 0 LINE",
+"262 24 OFFCURVE",
+"254 32 OFFCURVE",
+"230 32 CURVE SMOOTH",
+"162 32 LINE",
+"162 708 LINE",
+"18 708 LINE",
+"18 676 LINE",
+"112 676 LINE",
+"112 32 LINE",
+"18 32 LINE",
+"18 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"579 573 LINE",
-"659 573 LINE",
-"659 600 LINE",
-"457 600 LINE",
-"457 573 LINE",
-"537 573 LINE",
-"537 5 LINE",
-"579 5 LINE"
+"683 676 LINE",
+"777 676 LINE",
+"777 708 LINE",
+"539 708 LINE",
+"539 676 LINE",
+"633 676 LINE",
+"633 6 LINE",
+"683 6 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"579 5 LINE",
-"579 141 LINE",
-"184 600 LINE",
-"104 600 LINE",
-"104 483 LINE",
-"522 -5 LINE"
+"683 6 LINE",
+"683 166 LINE",
+"217 708 LINE",
+"123 708 LINE",
+"123 570 LINE",
+"616 -6 LINE"
 );
 }
 );
@@ -152,34 +152,34 @@ paths = (
 {
 closed = 1;
 nodes = (
-"457 573 LINE",
-"537 573 LINE",
-"537 164 LINE",
-"556 164 LINE",
-"184 600 LINE",
-"15 600 LINE",
-"15 573 LINE",
-"95 573 LINE",
-"95 27 LINE",
-"15 27 LINE",
-"15 0 LINE",
-"222 0 LINE",
-"222 20 OFFCURVE",
-"215 27 OFFCURVE",
-"195 27 CURVE SMOOTH",
-"137 27 LINE",
-"137 476 LINE",
-"110 476 LINE",
-"522 -5 LINE",
-"579 5 LINE",
-"579 573 LINE",
-"659 573 LINE",
-"659 600 LINE",
-"457 600 LINE"
+"539 676 LINE",
+"633 676 LINE",
+"633 193 LINE",
+"656 193 LINE",
+"217 708 LINE",
+"18 708 LINE",
+"18 676 LINE",
+"112 676 LINE",
+"112 32 LINE",
+"18 32 LINE",
+"18 0 LINE",
+"262 0 LINE",
+"262 24 OFFCURVE",
+"254 32 OFFCURVE",
+"230 32 CURVE SMOOTH",
+"162 32 LINE",
+"162 561 LINE",
+"130 561 LINE",
+"616 -6 LINE",
+"683 6 LINE",
+"683 676 LINE",
+"777 676 LINE",
+"777 708 LINE",
+"539 708 LINE"
 );
 }
 );
-width = 664;
+width = 783;
 }
 );
 leftKerningGroup = I;

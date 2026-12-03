@@ -6,42 +6,42 @@ components = (
 {
 alignment = -1;
 name = fraction;
-transform = "{1, 0, 0, 1, 309, 0}";
+transform = "{1, 0, 0, 1, 364, 0}";
 },
 {
 alignment = -1;
 name = zero.numr;
-transform = "{1, 0, 0, 1, 20, 289}";
+transform = "{1, 0, 0, 1, 24, 341}";
 },
 {
 alignment = -1;
 name = zero.numr;
-transform = "{1, 0, 0, 1, 399, 0}";
+transform = "{1, 0, 0, 1, 471, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 803;
+width = 947;
 },
 {
 components = (
 {
 alignment = -1;
 name = fraction;
-transform = "{1, 0, 0, 1, 323, 0}";
+transform = "{1, 0, 0, 1, 381, 0}";
 },
 {
 alignment = -1;
 name = zero.numr;
-transform = "{1, 0, 0, 1, 10, 289}";
+transform = "{1, 0, 0, 1, 12, 341}";
 },
 {
 alignment = -1;
 name = zero.numr;
-transform = "{1, 0, 0, 1, 409, 0}";
+transform = "{1, 0, 0, 1, 482, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 836;
+width = 986;
 }
 );
 unicode = 0025;

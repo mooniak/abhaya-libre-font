@@ -7,19 +7,19 @@ paths = (
 {
 closed = 1;
 nodes = (
-"433 298 LINE",
-"433 340 LINE",
-"45 340 LINE",
-"45 298 LINE"
+"511 351 LINE",
+"511 401 LINE",
+"53 401 LINE",
+"53 351 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"410 108 LINE",
-"465 108 LINE",
-"465 340 LINE",
-"410 340 LINE"
+"483 127 LINE",
+"548 127 LINE",
+"548 401 LINE",
+"483 401 LINE"
 );
 }
 );
@@ -29,23 +29,23 @@ paths = (
 {
 closed = 1;
 nodes = (
-"424 296 LINE",
-"424 332 LINE",
-"45 332 LINE",
-"45 296 LINE"
+"500 349 LINE",
+"500 392 LINE",
+"53 392 LINE",
+"53 349 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"402 118 LINE",
-"447 118 LINE",
-"447 332 LINE",
-"402 332 LINE"
+"474 139 LINE",
+"527 139 LINE",
+"527 392 LINE",
+"474 392 LINE"
 );
 }
 );
-width = 492;
+width = 580;
 },
 {
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
@@ -53,23 +53,23 @@ paths = (
 {
 closed = 1;
 nodes = (
-"418 298 LINE",
-"418 340 LINE",
-"30 340 LINE",
-"30 298 LINE"
+"493 351 LINE",
+"493 401 LINE",
+"35 401 LINE",
+"35 351 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"395 108 LINE",
-"450 108 LINE",
-"450 340 LINE",
-"395 340 LINE"
+"466 127 LINE",
+"531 127 LINE",
+"531 401 LINE",
+"466 401 LINE"
 );
 }
 );
-width = 480;
+width = 566;
 }
 );
 unicode = 00AC;

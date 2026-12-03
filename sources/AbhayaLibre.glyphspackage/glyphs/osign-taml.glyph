@@ -8,15 +8,15 @@ name = "esign-taml";
 },
 {
 name = dottedCircle;
-transform = "{1, 0, 0, 1, 713, 0}";
+transform = "{1, 0, 0, 1, 841, 0}";
 },
 {
 name = "aasign-taml";
-transform = "{1, 0, 0, 1, 1290, 0}";
+transform = "{1, 0, 0, 1, 1521, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 1740;
+width = 2052;
 },
 {
 components = (
@@ -25,15 +25,15 @@ name = "esign-taml";
 },
 {
 name = dottedCircle;
-transform = "{1, 0, 0, 1, 703, 0}";
+transform = "{1, 0, 0, 1, 829, 0}";
 },
 {
 name = "aasign-taml";
-transform = "{1, 0, 0, 1, 1111, 0}";
+transform = "{1, 0, 0, 1, 1310, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 1675;
+width = 1975;
 }
 );
 unicode = 0BCA;

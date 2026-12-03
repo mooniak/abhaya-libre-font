@@ -9,11 +9,11 @@ name = g;
 {
 alignment = -1;
 name = commaaccent;
-transform = "{-1, 0, 0, -1, 493, 455}";
+transform = "{-1, 0, 0, -1, 581, 537}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 481;
+width = 567;
 },
 {
 components = (
@@ -23,11 +23,11 @@ name = g;
 {
 alignment = -1;
 name = commaaccent;
-transform = "{-1, 0, 0, -1, 493, 456}";
+transform = "{-1, 0, 0, -1, 581, 538}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 506;
+width = 597;
 }
 );
 unicode = 0123;

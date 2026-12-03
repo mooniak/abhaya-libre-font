@@ -7,10 +7,10 @@ paths = (
 {
 closed = 1;
 nodes = (
-"-20 9 LINE",
-"-20 743 LINE",
-"20 743 LINE",
-"20 9 LINE"
+"-24 11 LINE",
+"-24 876 LINE",
+"24 876 LINE",
+"24 11 LINE"
 );
 }
 );
@@ -22,10 +22,10 @@ paths = (
 {
 closed = 1;
 nodes = (
-"-39 -10 LINE",
-"-39 762 LINE",
-"39 762 LINE",
-"39 -10 LINE"
+"-46 -12 LINE",
+"-46 899 LINE",
+"46 899 LINE",
+"46 -12 LINE"
 );
 }
 );

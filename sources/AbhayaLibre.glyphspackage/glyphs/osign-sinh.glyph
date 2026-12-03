@@ -8,16 +8,16 @@ name = "esign-sinh";
 },
 {
 name = "aasign-sinh";
-transform = "{1, 0, 0, 1, 878, 0}";
+transform = "{1, 0, 0, 1, 1035, 0}";
 },
 {
 alignment = 1;
 name = bullet;
-transform = "{1, 0, 0, 1, 524, 0}";
+transform = "{1, 0, 0, 1, 618, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 1170;
+width = 1380;
 },
 {
 components = (
@@ -26,16 +26,16 @@ name = "esign-sinh";
 },
 {
 name = "aasign-sinh";
-transform = "{1, 0, 0, 1, 878, 0}";
+transform = "{1, 0, 0, 1, 1035, 0}";
 },
 {
 alignment = 1;
 name = bullet;
-transform = "{1, 0, 0, 1, 554, 0}";
+transform = "{1, 0, 0, 1, 653, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 1182;
+width = 1394;
 }
 );
 unicode = 0DDC;

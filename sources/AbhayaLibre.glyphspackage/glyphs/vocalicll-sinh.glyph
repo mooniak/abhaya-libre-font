@@ -11,11 +11,11 @@ name = "vocalicl-sinh";
 {
 alignment = -1;
 name = "vocaliclsign-sinh";
-transform = "{1, 0, 0, 1, 770, 0}";
+transform = "{1, 0, 0, 1, 908, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 1230;
+width = 1450;
 },
 {
 components = (
@@ -24,11 +24,11 @@ name = "vocalicl-sinh";
 },
 {
 name = "vocaliclsign-sinh";
-transform = "{1, 0, 0, 1, 800, 0}";
+transform = "{1, 0, 0, 1, 943, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 1230;
+width = 1450;
 }
 );
 unicode = 0D90;

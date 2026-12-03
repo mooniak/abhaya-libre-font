@@ -5,11 +5,11 @@ layers = (
 anchors = (
 {
 name = ogonek;
-position = "{285, 9}";
+position = "{336, 11}";
 },
 {
 name = top;
-position = "{165, 630}";
+position = "{195, 743}";
 }
 );
 background = {
@@ -17,20 +17,20 @@ paths = (
 {
 closed = 1;
 nodes = (
-"120 26 LINE",
-"120 574 LINE",
-"37 574 LINE",
-"37 600 LINE",
-"293 600 LINE",
-"293 574 LINE",
-"210 574 LINE",
-"210 26 LINE",
-"268 26 LINE SMOOTH",
-"288 26 OFFCURVE",
-"293 22 OFFCURVE",
-"293 0 CURVE",
-"37 0 LINE",
-"37 26 LINE"
+"142 31 LINE",
+"142 677 LINE",
+"44 677 LINE",
+"44 708 LINE",
+"346 708 LINE",
+"346 677 LINE",
+"248 677 LINE",
+"248 31 LINE",
+"316 31 LINE SMOOTH",
+"340 31 OFFCURVE",
+"346 26 OFFCURVE",
+"346 0 CURVE",
+"44 0 LINE",
+"44 31 LINE"
 );
 }
 );
@@ -38,7 +38,7 @@ nodes = (
 components = (
 {
 name = vertical_stem_upper;
-transform = "{1, 0, 0, 1, 80, 0}";
+transform = "{1, 0, 0, 1, 94, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
@@ -46,41 +46,41 @@ paths = (
 {
 closed = 1;
 nodes = (
-"285 574 LINE",
-"285 600 LINE",
-"40 600 LINE",
-"40 574 LINE"
+"336 677 LINE",
+"336 708 LINE",
+"47 708 LINE",
+"47 677 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"285 0 LINE",
-"285 20 OFFCURVE",
-"279 26 OFFCURVE",
-"259 26 CURVE SMOOTH",
-"40 26 LINE",
-"40 0 LINE"
+"336 0 LINE",
+"336 24 OFFCURVE",
+"329 31 OFFCURVE",
+"305 31 CURVE SMOOTH",
+"47 31 LINE",
+"47 0 LINE"
 );
 }
 );
-width = 325;
+width = 383;
 },
 {
 anchors = (
 {
 name = ogonek;
-position = "{300, 9}";
+position = "{354, 11}";
 },
 {
 name = top;
-position = "{166, 630}";
+position = "{196, 743}";
 }
 );
 components = (
 {
 name = vertical_stem_upper;
-transform = "{1, 0, 0, 1, 58, 0}";
+transform = "{1, 0, 0, 1, 68, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
@@ -88,25 +88,25 @@ paths = (
 {
 closed = 1;
 nodes = (
-"320 573 LINE",
-"320 600 LINE",
-"20 600 LINE",
-"20 573 LINE"
+"377 676 LINE",
+"377 708 LINE",
+"24 708 LINE",
+"24 676 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"320 0 LINE",
-"320 20 OFFCURVE",
-"313 27 OFFCURVE",
-"293 27 CURVE SMOOTH",
-"20 27 LINE",
-"20 0 LINE"
+"377 0 LINE",
+"377 24 OFFCURVE",
+"369 32 OFFCURVE",
+"346 32 CURVE SMOOTH",
+"24 32 LINE",
+"24 0 LINE"
 );
 }
 );
-width = 340;
+width = 401;
 }
 );
 leftKerningGroup = I;

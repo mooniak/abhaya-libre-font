@@ -8,11 +8,11 @@ name = "lithtwo-sinh";
 },
 {
 name = "aasign-sinh";
-transform = "{1, 0, 0, 1, 955, 0}";
+transform = "{1, 0, 0, 1, 1126, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 1265;
+width = 1492;
 },
 {
 components = (
@@ -21,11 +21,11 @@ name = "lithtwo-sinh";
 },
 {
 name = "aasign-sinh";
-transform = "{1, 0, 0, 1, 940, 0}";
+transform = "{1, 0, 0, 1, 1108, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 1264;
+width = 1491;
 }
 );
 unicode = 0DE9;

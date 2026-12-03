@@ -5,7 +5,7 @@ layers = (
 components = (
 {
 name = vertical_stem_upper;
-transform = "{1, 0, 0, 1, 80, 0}";
+transform = "{1, 0, 0, 1, 94, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
@@ -13,43 +13,43 @@ paths = (
 {
 closed = 1;
 nodes = (
-"506 420 LINE",
-"501 600 LINE",
-"40 600 LINE",
-"40 574 LINE",
-"366 574 LINE SMOOTH",
-"433 574 OFFCURVE",
-"458 515 OFFCURVE",
-"472 467 CURVE SMOOTH",
-"486 420 LINE"
+"597 495 LINE",
+"591 708 LINE",
+"47 708 LINE",
+"47 677 LINE",
+"432 677 LINE SMOOTH",
+"511 677 OFFCURVE",
+"540 607 OFFCURVE",
+"557 551 CURVE SMOOTH",
+"573 495 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"326 0 LINE",
-"326 26 LINE",
-"40 26 LINE",
-"40 0 LINE"
+"384 0 LINE",
+"384 31 LINE",
+"47 31 LINE",
+"47 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"412 295 LINE",
-"412 324 LINE",
-"162 324 LINE",
-"162 295 LINE"
+"486 348 LINE",
+"486 382 LINE",
+"191 382 LINE",
+"191 348 LINE"
 );
 }
 );
-width = 516;
+width = 608;
 },
 {
 components = (
 {
 name = vertical_stem_upper;
-transform = "{1, 0, 0, 1, 58, 0}";
+transform = "{1, 0, 0, 1, 68, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
@@ -57,37 +57,37 @@ paths = (
 {
 closed = 1;
 nodes = (
-"524 403 LINE",
-"520 600 LINE",
-"20 600 LINE",
-"20 573 LINE",
-"353 573 LINE SMOOTH",
-"429 573 OFFCURVE",
-"458 526 OFFCURVE",
-"473 477 CURVE SMOOTH",
-"495 403 LINE"
+"618 475 LINE",
+"613 708 LINE",
+"24 708 LINE",
+"24 676 LINE",
+"416 676 LINE SMOOTH",
+"506 676 OFFCURVE",
+"540 620 OFFCURVE",
+"558 563 CURVE SMOOTH",
+"584 475 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"358 0 LINE",
-"358 27 LINE",
-"20 27 LINE",
-"20 0 LINE"
+"422 0 LINE",
+"422 32 LINE",
+"24 32 LINE",
+"24 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"432 294 LINE",
-"432 324 LINE",
-"162 324 LINE",
-"162 294 LINE"
+"509 347 LINE",
+"509 382 LINE",
+"191 382 LINE",
+"191 347 LINE"
 );
 }
 );
-width = 529;
+width = 624;
 }
 );
 leftKerningGroup = I;

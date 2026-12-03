@@ -8,11 +8,11 @@ name = W;
 },
 {
 name = circumflex;
-transform = "{1, 0, 0, 1, 185, 130}";
+transform = "{1, 0, 0, 1, 218, 153}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 830;
+width = 979;
 },
 {
 components = (
@@ -21,11 +21,11 @@ name = W;
 },
 {
 name = circumflex;
-transform = "{1, 0, 0, 1, 226, 130}";
+transform = "{1, 0, 0, 1, 267, 153}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 893;
+width = 1053;
 }
 );
 unicode = 0174;

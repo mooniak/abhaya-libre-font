@@ -8,11 +8,11 @@ name = N;
 },
 {
 name = tilde;
-transform = "{1, 0, 0, 1, 87, 130}";
+transform = "{1, 0, 0, 1, 103, 153}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 669;
+width = 789;
 },
 {
 components = (
@@ -21,11 +21,11 @@ name = N;
 },
 {
 name = tilde;
-transform = "{1, 0, 0, 1, 78, 130}";
+transform = "{1, 0, 0, 1, 92, 153}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 664;
+width = 783;
 }
 );
 leftKerningGroup = N;

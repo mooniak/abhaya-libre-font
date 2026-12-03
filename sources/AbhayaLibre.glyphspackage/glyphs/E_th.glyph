@@ -8,16 +8,16 @@ name = D;
 },
 {
 name = hyphen;
-transform = "{1, 0, 0, 1, 0, 90}";
+transform = "{1, 0, 0, 1, 0, 106}";
 }
 );
 guideLines = (
 {
-position = "{391, 311}";
+position = "{461, 367}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 679;
+width = 801;
 },
 {
 components = (
@@ -26,16 +26,16 @@ name = D;
 },
 {
 name = hyphen;
-transform = "{1, 0, 0, 1, 0, 93}";
+transform = "{1, 0, 0, 1, 0, 110}";
 }
 );
 guideLines = (
 {
-position = "{391, 311}";
+position = "{461, 367}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 670;
+width = 790;
 }
 );
 unicode = 00D0;

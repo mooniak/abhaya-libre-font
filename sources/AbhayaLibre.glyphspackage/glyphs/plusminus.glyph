@@ -7,28 +7,28 @@ paths = (
 {
 closed = 1;
 nodes = (
-"418 253 LINE",
-"418 295 LINE",
-"30 295 LINE",
-"30 253 LINE"
+"493 298 LINE",
+"493 348 LINE",
+"35 348 LINE",
+"35 298 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"197 113 LINE",
-"252 113 LINE",
-"252 435 LINE",
-"197 435 LINE"
+"232 133 LINE",
+"297 133 LINE",
+"297 513 LINE",
+"232 513 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"418 28 LINE",
-"418 70 LINE",
-"30 70 LINE",
-"30 28 LINE"
+"493 33 LINE",
+"493 83 LINE",
+"35 83 LINE",
+"35 33 LINE"
 );
 }
 );
@@ -38,32 +38,32 @@ paths = (
 {
 closed = 1;
 nodes = (
-"424 256 LINE",
-"424 292 LINE",
-"45 292 LINE",
-"45 256 LINE"
+"500 302 LINE",
+"500 344 LINE",
+"53 344 LINE",
+"53 302 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"212 118 LINE",
-"257 118 LINE",
-"257 430 LINE",
-"212 430 LINE"
+"250 139 LINE",
+"303 139 LINE",
+"303 507 LINE",
+"250 507 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"424 36 LINE",
-"424 72 LINE",
-"45 72 LINE",
-"45 36 LINE"
+"500 42 LINE",
+"500 85 LINE",
+"53 85 LINE",
+"53 42 LINE"
 );
 }
 );
-width = 469;
+width = 553;
 },
 {
 background = {
@@ -71,28 +71,28 @@ paths = (
 {
 closed = 1;
 nodes = (
-"418 253 LINE",
-"418 295 LINE",
-"30 295 LINE",
-"30 253 LINE"
+"493 298 LINE",
+"493 348 LINE",
+"35 348 LINE",
+"35 298 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"197 113 LINE",
-"252 113 LINE",
-"252 435 LINE",
-"197 435 LINE"
+"232 133 LINE",
+"297 133 LINE",
+"297 513 LINE",
+"232 513 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"418 28 LINE",
-"418 70 LINE",
-"30 70 LINE",
-"30 28 LINE"
+"493 33 LINE",
+"493 83 LINE",
+"35 83 LINE",
+"35 33 LINE"
 );
 }
 );
@@ -102,32 +102,32 @@ paths = (
 {
 closed = 1;
 nodes = (
-"418 253 LINE",
-"418 295 LINE",
-"30 295 LINE",
-"30 253 LINE"
+"493 298 LINE",
+"493 348 LINE",
+"35 348 LINE",
+"35 298 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"197 113 LINE",
-"252 113 LINE",
-"252 435 LINE",
-"197 435 LINE"
+"232 133 LINE",
+"297 133 LINE",
+"297 513 LINE",
+"232 513 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"418 28 LINE",
-"418 70 LINE",
-"30 70 LINE",
-"30 28 LINE"
+"493 33 LINE",
+"493 83 LINE",
+"35 83 LINE",
+"35 33 LINE"
 );
 }
 );
-width = 448;
+width = 528;
 }
 );
 unicode = 00B1;

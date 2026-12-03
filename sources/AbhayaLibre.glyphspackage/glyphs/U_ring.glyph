@@ -9,11 +9,11 @@ name = U;
 {
 alignment = -1;
 name = ring;
-transform = "{1, 0, 0, 1, 109, 130}";
+transform = "{1, 0, 0, 1, 129, 153}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 632;
+width = 745;
 },
 {
 components = (
@@ -23,11 +23,11 @@ name = U;
 {
 alignment = -1;
 name = ring;
-transform = "{1, 0, 0, 1, 128, 130}";
+transform = "{1, 0, 0, 1, 151, 153}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 647;
+width = 763;
 }
 );
 unicode = 016E;

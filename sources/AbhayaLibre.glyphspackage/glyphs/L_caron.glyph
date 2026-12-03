@@ -9,11 +9,11 @@ name = L;
 {
 alignment = -1;
 name = czechcaron;
-transform = "{1, 0, 0, 1, 100, -50}";
+transform = "{1, 0, 0, 1, 118, -59}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 493;
+width = 581;
 },
 {
 components = (
@@ -23,11 +23,11 @@ name = L;
 {
 alignment = -1;
 name = czechcaron;
-transform = "{1, 0, 0, 1, 163, -50}";
+transform = "{1, 0, 0, 1, 192, -59}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 514;
+width = 606;
 }
 );
 unicode = 013D;

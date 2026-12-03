@@ -6,22 +6,22 @@ components = (
 {
 alignment = -1;
 name = one.numr;
-transform = "{1, 0, 0, 1, 10, 329}";
+transform = "{1, 0, 0, 1, 12, 388}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 287;
+width = 338;
 },
 {
 components = (
 {
 alignment = -1;
 name = one.numr;
-transform = "{1, 0, 0, 1, 10, 319}";
+transform = "{1, 0, 0, 1, 12, 376}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 328;
+width = 387;
 }
 );
 leftMetricsKey = one;

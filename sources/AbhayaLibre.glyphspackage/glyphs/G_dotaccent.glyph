@@ -8,11 +8,11 @@ name = G;
 },
 {
 name = dotaccent;
-transform = "{1, 0, 0, 1, 208, 130}";
+transform = "{1, 0, 0, 1, 245, 153}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 694;
+width = 818;
 },
 {
 components = (
@@ -21,11 +21,11 @@ name = G;
 },
 {
 name = dotaccent;
-transform = "{1, 0, 0, 1, 215, 130}";
+transform = "{1, 0, 0, 1, 254, 153}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 695;
+width = 820;
 }
 );
 unicode = 0120;

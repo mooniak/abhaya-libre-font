@@ -5,7 +5,7 @@ layers = (
 anchors = (
 {
 name = virama;
-position = "{313, 425}";
+position = "{369, 501}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
@@ -13,24 +13,24 @@ paths = (
 {
 closed = 1;
 nodes = (
-"555 0 LINE",
-"555 425 LINE",
-"480 425 LINE",
-"480 30 LINE",
-"145 30 LINE",
-"145 425 LINE",
-"70 425 LINE",
-"70 0 LINE"
+"654 0 LINE",
+"654 501 LINE",
+"566 501 LINE",
+"566 35 LINE",
+"171 35 LINE",
+"171 501 LINE",
+"83 501 LINE",
+"83 0 LINE"
 );
 }
 );
-width = 625;
+width = 737;
 },
 {
 anchors = (
 {
 name = virama;
-position = "{342, 430}";
+position = "{403, 507}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
@@ -38,18 +38,18 @@ paths = (
 {
 closed = 1;
 nodes = (
-"623 0 LINE",
-"623 430 LINE",
-"493 430 LINE",
-"493 30 LINE",
-"190 30 LINE",
-"190 430 LINE",
-"60 430 LINE",
-"60 0 LINE"
+"735 0 LINE",
+"735 507 LINE",
+"581 507 LINE",
+"581 35 LINE",
+"224 35 LINE",
+"224 507 LINE",
+"71 507 LINE",
+"71 0 LINE"
 );
 }
 );
-width = 683;
+width = 805;
 }
 );
 unicode = 0BAA;

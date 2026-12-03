@@ -5,29 +5,29 @@ layers = (
 components = (
 {
 name = quotedblbase;
-transform = "{1, 0, 0, 1, 0, 512}";
+transform = "{1, 0, 0, 1, 0, 604}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 305;
+width = 360;
 },
 {
 components = (
 {
 name = quotedblbase;
-transform = "{1, 0, 0, 1, 0, 519}";
+transform = "{1, 0, 0, 1, 0, 612}";
 }
 );
 guideLines = (
 {
-position = "{39, 660}";
+position = "{46, 778}";
 },
 {
-position = "{39, 409}";
+position = "{46, 482}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 336;
+width = 396;
 }
 );
 unicode = 201D;

@@ -8,11 +8,11 @@ name = dotlessi;
 },
 {
 name = grave;
-transform = "{1, 0, 0, 1, -109, 0}";
+transform = "{1, 0, 0, 1, -129, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 287;
+width = 338;
 },
 {
 components = (
@@ -21,11 +21,11 @@ name = dotlessi;
 },
 {
 name = grave;
-transform = "{1, 0, 0, 1, -137, 0}";
+transform = "{1, 0, 0, 1, -162, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 283;
+width = 334;
 }
 );
 unicode = 00EC;

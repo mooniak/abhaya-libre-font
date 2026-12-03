@@ -7,14 +7,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"125 0 LINE",
-"125 600 LINE",
-"40 600 LINE",
-"40 0 LINE"
+"147 0 LINE",
+"147 708 LINE",
+"47 708 LINE",
+"47 0 LINE"
 );
 }
 );
-width = 170;
+width = 200;
 },
 {
 background = {
@@ -22,10 +22,10 @@ paths = (
 {
 closed = 1;
 nodes = (
-"184 0 LINE",
-"184 600 LINE",
-"40 600 LINE",
-"40 0 LINE"
+"217 0 LINE",
+"217 708 LINE",
+"47 708 LINE",
+"47 0 LINE"
 );
 }
 );
@@ -35,14 +35,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"182 0 LINE",
-"182 600 LINE",
-"42 600 LINE",
-"42 0 LINE"
+"215 0 LINE",
+"215 708 LINE",
+"50 708 LINE",
+"50 0 LINE"
 );
 }
 );
-width = 224;
+width = 264;
 },
 {
 associatedMasterId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
@@ -52,14 +52,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"125 0 LINE",
-"125 600 LINE",
-"40 600 LINE",
-"40 0 LINE"
+"147 0 LINE",
+"147 708 LINE",
+"47 708 LINE",
+"47 0 LINE"
 );
 }
 );
-width = 170;
+width = 200;
 },
 {
 associatedMasterId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
@@ -68,10 +68,10 @@ paths = (
 {
 closed = 1;
 nodes = (
-"184 0 LINE",
-"184 600 LINE",
-"40 600 LINE",
-"40 0 LINE"
+"217 0 LINE",
+"217 708 LINE",
+"47 708 LINE",
+"47 0 LINE"
 );
 }
 );
@@ -82,14 +82,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"182 0 LINE",
-"182 600 LINE",
-"42 600 LINE",
-"42 0 LINE"
+"215 0 LINE",
+"215 708 LINE",
+"50 708 LINE",
+"50 0 LINE"
 );
 }
 );
-width = 224;
+width = 264;
 }
 );
 }

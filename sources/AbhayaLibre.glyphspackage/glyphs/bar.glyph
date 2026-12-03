@@ -4,7 +4,7 @@ layers = (
 {
 guideLines = (
 {
-position = "{206, -136}";
+position = "{243, -160}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
@@ -12,14 +12,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"110 -136 LINE",
-"110 650 LINE",
-"167 650 LINE",
-"167 -136 LINE"
+"130 -160 LINE",
+"130 767 LINE",
+"197 767 LINE",
+"197 -160 LINE"
 );
 }
 );
-width = 277;
+width = 327;
 },
 {
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
@@ -27,14 +27,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"90 -136 LINE",
-"90 650 LINE",
-"170 650 LINE",
-"170 -136 LINE"
+"106 -160 LINE",
+"106 767 LINE",
+"200 767 LINE",
+"200 -160 LINE"
 );
 }
 );
-width = 260;
+width = 307;
 }
 );
 unicode = 007C;

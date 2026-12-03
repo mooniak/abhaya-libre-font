@@ -5,15 +5,15 @@ layers = (
 anchors = (
 {
 name = bottom;
-position = "{272, 0}";
+position = "{321, 0}";
 },
 {
 name = ogonek;
-position = "{492, 9}";
+position = "{580, 11}";
 },
 {
 name = top;
-position = "{292, 630}";
+position = "{344, 743}";
 }
 );
 background = {
@@ -21,38 +21,38 @@ paths = (
 {
 closed = 1;
 nodes = (
-"506 420 LINE",
-"501 600 LINE",
-"37 600 LINE",
-"37 574 LINE",
-"356 574 LINE SMOOTH",
-"423 574 OFFCURVE",
-"458 515 OFFCURVE",
-"472 467 CURVE SMOOTH",
-"486 420 LINE"
+"597 495 LINE",
+"591 708 LINE",
+"44 708 LINE",
+"44 677 LINE",
+"420 677 LINE SMOOTH",
+"499 677 OFFCURVE",
+"540 607 OFFCURVE",
+"557 551 CURVE SMOOTH",
+"573 495 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"501 0 LINE",
-"506 180 LINE",
-"486 180 LINE",
-"472 133 LINE SMOOTH",
-"457 82 OFFCURVE",
-"423 26 OFFCURVE",
-"356 26 CURVE SMOOTH",
-"37 26 LINE",
-"37 0 LINE"
+"591 0 LINE",
+"597 212 LINE",
+"573 212 LINE",
+"557 157 LINE SMOOTH",
+"539 97 OFFCURVE",
+"499 31 OFFCURVE",
+"420 31 CURVE SMOOTH",
+"44 31 LINE",
+"44 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"412 295 LINE",
-"412 324 LINE",
-"162 324 LINE",
-"162 295 LINE"
+"486 348 LINE",
+"486 382 LINE",
+"191 382 LINE",
+"191 348 LINE"
 );
 }
 );
@@ -60,7 +60,7 @@ nodes = (
 components = (
 {
 name = vertical_stem_upper;
-transform = "{1, 0, 0, 1, 80, 0}";
+transform = "{1, 0, 0, 1, 94, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
@@ -68,56 +68,56 @@ paths = (
 {
 closed = 1;
 nodes = (
-"506 420 LINE",
-"501 600 LINE",
-"40 600 LINE",
-"40 574 LINE",
-"366 574 LINE SMOOTH",
-"433 574 OFFCURVE",
-"458 515 OFFCURVE",
-"472 467 CURVE SMOOTH",
-"486 420 LINE"
+"597 495 LINE",
+"591 708 LINE",
+"47 708 LINE",
+"47 677 LINE",
+"432 677 LINE SMOOTH",
+"511 677 OFFCURVE",
+"540 607 OFFCURVE",
+"557 551 CURVE SMOOTH",
+"573 495 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"501 0 LINE",
-"506 180 LINE",
-"486 180 LINE",
-"472 133 LINE SMOOTH",
-"457 82 OFFCURVE",
-"433 26 OFFCURVE",
-"366 26 CURVE SMOOTH",
-"40 26 LINE",
-"40 0 LINE"
+"591 0 LINE",
+"597 212 LINE",
+"573 212 LINE",
+"557 157 LINE SMOOTH",
+"539 97 OFFCURVE",
+"511 31 OFFCURVE",
+"432 31 CURVE SMOOTH",
+"47 31 LINE",
+"47 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"412 295 LINE",
-"412 324 LINE",
-"162 324 LINE",
-"162 295 LINE"
+"486 348 LINE",
+"486 382 LINE",
+"191 382 LINE",
+"191 348 LINE"
 );
 }
 );
-width = 556;
+width = 656;
 },
 {
 anchors = (
 {
 name = bottom;
-position = "{276, 0}";
+position = "{325, 0}";
 },
 {
 name = ogonek;
-position = "{510, 9}";
+position = "{601, 11}";
 },
 {
 name = top;
-position = "{298, 630}";
+position = "{351, 743}";
 }
 );
 background = {
@@ -125,29 +125,29 @@ paths = (
 {
 closed = 1;
 nodes = (
-"22 27 LINE",
-"338 27 LINE SMOOTH",
-"414 27 OFFCURVE",
-"433 74 OFFCURVE",
-"451 123 CURVE SMOOTH",
-"485 217 LINE",
-"514 217 LINE",
-"510 0 LINE",
-"22 0 LINE"
+"26 32 LINE",
+"399 32 LINE SMOOTH",
+"488 32 OFFCURVE",
+"511 87 OFFCURVE",
+"532 145 CURVE SMOOTH",
+"572 256 LINE",
+"606 256 LINE",
+"601 0 LINE",
+"26 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"510 600 LINE",
-"514 383 LINE",
-"485 383 LINE",
-"451 477 LINE SMOOTH",
-"433 526 OFFCURVE",
-"414 573 OFFCURVE",
-"338 573 CURVE SMOOTH",
-"22 573 LINE",
-"22 600 LINE"
+"601 708 LINE",
+"606 452 LINE",
+"572 452 LINE",
+"532 563 LINE SMOOTH",
+"511 620 OFFCURVE",
+"488 676 OFFCURVE",
+"399 676 CURVE SMOOTH",
+"26 676 LINE",
+"26 708 LINE"
 );
 }
 );
@@ -155,7 +155,7 @@ nodes = (
 components = (
 {
 name = vertical_stem_upper;
-transform = "{1, 0, 0, 1, 58, 0}";
+transform = "{1, 0, 0, 1, 68, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
@@ -163,42 +163,42 @@ paths = (
 {
 closed = 1;
 nodes = (
-"524 408 LINE",
-"520 600 LINE",
-"20 600 LINE",
-"20 573 LINE",
-"353 573 LINE SMOOTH",
-"430 573 OFFCURVE",
-"457 526 OFFCURVE",
-"473 477 CURVE SMOOTH",
-"495 408 LINE"
+"618 481 LINE",
+"613 708 LINE",
+"24 708 LINE",
+"24 676 LINE",
+"416 676 LINE SMOOTH",
+"507 676 OFFCURVE",
+"539 620 OFFCURVE",
+"558 563 CURVE SMOOTH",
+"584 481 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"520 0 LINE",
-"524 192 LINE",
-"495 192 LINE",
-"472 123 LINE SMOOTH",
-"456 76 OFFCURVE",
-"429 27 OFFCURVE",
-"353 27 CURVE SMOOTH",
-"20 27 LINE",
-"20 0 LINE"
+"613 0 LINE",
+"618 226 LINE",
+"584 226 LINE",
+"557 145 LINE SMOOTH",
+"538 90 OFFCURVE",
+"506 32 OFFCURVE",
+"416 32 CURVE SMOOTH",
+"24 32 LINE",
+"24 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"432 294 LINE",
-"432 324 LINE",
-"162 324 LINE",
-"162 294 LINE"
+"509 347 LINE",
+"509 382 LINE",
+"191 382 LINE",
+"191 347 LINE"
 );
 }
 );
-width = 569;
+width = 671;
 }
 );
 leftKerningGroup = I;

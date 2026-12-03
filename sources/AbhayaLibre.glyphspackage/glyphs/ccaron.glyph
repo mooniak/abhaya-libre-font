@@ -8,11 +8,11 @@ name = c;
 },
 {
 name = caron;
-transform = "{1, 0, 0, 1, -5, 0}";
+transform = "{1, 0, 0, 1, -6, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 435;
+width = 513;
 },
 {
 components = (
@@ -24,7 +24,7 @@ name = caron;
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 454;
+width = 535;
 }
 );
 unicode = 010D;

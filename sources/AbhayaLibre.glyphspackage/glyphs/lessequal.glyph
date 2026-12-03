@@ -7,27 +7,27 @@ paths = (
 {
 closed = 1;
 nodes = (
-"417 154 LINE",
-"89 266 LINE",
-"89 256 LINE",
-"417 369 LINE",
-"405 400 LINE",
-"45 274 LINE",
-"45 246 LINE",
-"404 123 LINE"
+"492 182 LINE",
+"105 314 LINE",
+"105 302 LINE",
+"492 435 LINE",
+"478 472 LINE",
+"53 323 LINE",
+"53 290 LINE",
+"476 145 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"414 46 LINE",
-"414 79 LINE",
-"45 79 LINE",
-"45 46 LINE"
+"488 54 LINE",
+"488 93 LINE",
+"53 93 LINE",
+"53 54 LINE"
 );
 }
 );
-width = 469;
+width = 553;
 },
 {
 background = {
@@ -35,23 +35,23 @@ paths = (
 {
 closed = 1;
 nodes = (
-"394 123 LINE",
-"407 154 LINE",
-"79 266 LINE",
-"79 256 LINE",
-"407 369 LINE",
-"395 400 LINE",
-"35 274 LINE",
-"35 246 LINE"
+"465 145 LINE",
+"480 182 LINE",
+"93 314 LINE",
+"93 302 LINE",
+"480 435 LINE",
+"466 472 LINE",
+"41 323 LINE",
+"41 290 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"404 46 LINE",
-"404 79 LINE",
-"35 79 LINE",
-"35 46 LINE"
+"476 54 LINE",
+"476 93 LINE",
+"41 93 LINE",
+"41 54 LINE"
 );
 }
 );
@@ -61,27 +61,27 @@ paths = (
 {
 closed = 1;
 nodes = (
-"411 161 LINE",
-"74 277 LINE",
-"74 255 LINE",
-"415 373 LINE",
-"401 410 LINE",
-"30 282 LINE",
-"30 248 LINE",
-"398 120 LINE"
+"485 190 LINE",
+"87 327 LINE",
+"87 301 LINE",
+"489 440 LINE",
+"473 483 LINE",
+"35 333 LINE",
+"35 292 LINE",
+"469 142 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"408 43 LINE",
-"408 85 LINE",
-"30 85 LINE",
-"30 43 LINE"
+"481 51 LINE",
+"481 100 LINE",
+"35 100 LINE",
+"35 51 LINE"
 );
 }
 );
-width = 440;
+width = 519;
 }
 );
 unicode = 2264;

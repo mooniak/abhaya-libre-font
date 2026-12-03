@@ -8,11 +8,11 @@ name = t;
 },
 {
 name = czechcaron;
-transform = "{1, 0, 0, 1, 325, 0}";
+transform = "{1, 0, 0, 1, 383, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 825;
+width = 973;
 },
 {
 components = (
@@ -21,11 +21,11 @@ name = t;
 },
 {
 name = czechcaron;
-transform = "{1, 0, 0, 1, 361, 0}";
+transform = "{1, 0, 0, 1, 426, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 861;
+width = 1015;
 }
 );
 unicode = 0165;

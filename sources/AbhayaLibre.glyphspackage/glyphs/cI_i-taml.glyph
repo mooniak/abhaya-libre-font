@@ -8,11 +8,11 @@ name = "ca-taml";
 },
 {
 name = "iisign-taml";
-transform = "{1, 0, 0, 1, 580, 0}";
+transform = "{1, 0, 0, 1, 684, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 518;
+width = 611;
 },
 {
 components = (
@@ -21,11 +21,11 @@ name = "ca-taml";
 },
 {
 name = "iisign-taml";
-transform = "{1, 0, 0, 1, 632, 0}";
+transform = "{1, 0, 0, 1, 745, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 599;
+width = 706;
 }
 );
 }

@@ -12,14 +12,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"176 45 LINE",
-"328 430 LINE",
-"294 430 LINE",
-"142 45 LINE"
+"208 53 LINE",
+"387 507 LINE",
+"347 507 LINE",
+"167 53 LINE"
 );
 }
 );
-width = 469;
+width = 553;
 },
 {
 components = (
@@ -32,14 +32,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"168 45 LINE",
-"320 430 LINE",
-"282 430 LINE",
-"130 45 LINE"
+"198 53 LINE",
+"377 507 LINE",
+"333 507 LINE",
+"153 53 LINE"
 );
 }
 );
-width = 448;
+width = 528;
 }
 );
 unicode = 2260;

@@ -8,11 +8,11 @@ name = A;
 },
 {
 name = ogonek;
-transform = "{1, 0, 0, 1, 289, 0}";
+transform = "{1, 0, 0, 1, 341, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 613;
+width = 723;
 },
 {
 components = (
@@ -21,11 +21,11 @@ name = A;
 },
 {
 name = ogonek;
-transform = "{1, 0, 0, 1, 305, 0}";
+transform = "{1, 0, 0, 1, 360, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 647;
+width = 763;
 }
 );
 unicode = 0104;

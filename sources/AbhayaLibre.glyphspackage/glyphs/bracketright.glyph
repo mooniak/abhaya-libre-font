@@ -5,21 +5,21 @@ layers = (
 components = (
 {
 name = bracketleft;
-transform = "{-1, 0, 0, 1, 363, 0}";
+transform = "{-1, 0, 0, 1, 428, 0}";
 }
 );
 layerId = "C18F3EFD-FA9C-4751-AD2F-5B966120D1A5";
-width = 363;
+width = 428;
 },
 {
 components = (
 {
 name = bracketleft;
-transform = "{-1, 0, 0, 1, 389, 0}";
+transform = "{-1, 0, 0, 1, 459, 0}";
 }
 );
 layerId = "AA78C373-A874-4B43-A7A1-B39102DDD1E4";
-width = 389;
+width = 459;
 }
 );
 unicode = 005D;
